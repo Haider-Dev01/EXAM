@@ -1,0 +1,29 @@
+# Dossiers
+node_modules/
+
+# Fichiers spécifiques (noms exacts tirés de ta capture)
+ANTIGRAVITY_PROMPT.md
+Blueprint.md
+Blueprintrapide.md          # au cas où c'est une variante
+CHECKLIST_RAPIDE.md
+COMMENCER_MAINTENANT.md
+DOCUMENTATION_MAINTENANT_COMPLETE.md
+ETAPE_2_COMPLETION.md
+ETAPE_3_COMPLETION.md
+ETAPE_3_NAVIGATION_GUIDE.md
+ETAPE_3_VALIDATION.md
+ETAPES_EXACTES.md
+FILES_INDEX.md
+first.txt
+GUIDE_COMPLET_RUN.md
+MYSQL_GUIDE.md
+package.json
+package-lock.json           # très souvent ignoré aussi
+QUICK_START.md
+README.md
+START_EVERYTHING.bat
+START_EVERYTHING.ps1
+START_EVERYTHING.sh
+start.bat
+start.sh
+VALIDATION_ZÉRO_PLACEHOLDER.md
